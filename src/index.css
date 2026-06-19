@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* ─── Light theme overrides ───────────────────────────────────────────────── */
+[data-theme="light"] {
+  color-scheme: light;
+}
+[data-theme="light"] .bg-neutral-950 { background-color: #f5f4f2 !important; }
+[data-theme="light"] .bg-neutral-900 { background-color: #eeede9 !important; }
+[data-theme="light"] .bg-neutral-800 { background-color: #e5e4e0 !important; }
+[data-theme="light"] .text-neutral-100 { color: #111111 !important; }
+[data-theme="light"] .text-neutral-200 { color: #2a2a2a !important; }
+[data-theme="light"] .text-neutral-300 { color: #3a3a3a !important; }
+[data-theme="light"] .text-neutral-400 { color: #555555 !important; }
+[data-theme="light"] .text-neutral-500 { color: #777777 !important; }
+[data-theme="light"] .text-neutral-600 { color: #999999 !important; }
+[data-theme="light"] .text-white { color: #111111 !important; }
+[data-theme="light"] .border-white\/8 { border-color: rgba(0,0,0,0.08) !important; }
+[data-theme="light"] .border-white\/10 { border-color: rgba(0,0,0,0.10) !important; }
+[data-theme="light"] .border-white\/12 { border-color: rgba(0,0,0,0.12) !important; }
+[data-theme="light"] .bg-white\/4 { background-color: rgba(0,0,0,0.03) !important; }
+[data-theme="light"] .bg-white\/6 { background-color: rgba(0,0,0,0.04) !important; }
+[data-theme="light"] .bg-white\/8 { background-color: rgba(0,0,0,0.05) !important; }
+[data-theme="light"] .bg-white\/10 { background-color: rgba(0,0,0,0.07) !important; }
+[data-theme="light"] .bg-white\/15 { background-color: rgba(0,0,0,0.10) !important; }
+[data-theme="light"] ::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15) !important; }
+[data-theme="light"] ::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.25) !important; }
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background: #0f0f0f;
+    color: #e5e5e5;
+  }
+
+  #root {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  img {
+    display: block;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+}
